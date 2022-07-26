@@ -82,5 +82,7 @@ David J. Pearce. 2021. A Lightweight Formalism for Reference Lifetimes and Borro
 ## Books
 
 Wirth’s _Compiler Construction_ if you can find a copy.
+
 Bertrand Meyer’s _Introduction to the Theory of Programming Languages_
+
 Denotational Semantics: A Methodology for Language Development by David A. Schmidt
