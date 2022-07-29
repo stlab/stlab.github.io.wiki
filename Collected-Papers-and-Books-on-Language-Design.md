@@ -3,6 +3,7 @@ This list was started from a series of emails requesting recommendations for gra
 ## Papers
 
 Ken Iverson’s _Notation as a Tool of Thought_
+
 John Backus’s _Can Programming Be Liberated From the von Neumann Style?_
 
 ### Specific Languages
@@ -73,11 +74,51 @@ David J. Pearce. 2021. A Lightweight Formalism for Reference Lifetimes and Borro
 
 
 “Communicating Sequential Processes” by C.A.R. Hoare
+
 “A Theory of Type Polymorphism in Programming” by R. Milner
+
 “The Development of the C Language” by D.M.Ritchie
+
 “Comprehending Monads” by P. Wadler
+
 “Parsing Expression Grammars: A Recognition-Based Syntactic Foundation” by B. Ford
+
 “A Comparative Study of Language Support for Generic Programming” by R/ Garcia, J. Järvi, A. Lumsdaine, J. Siek, and J. Willcock
+
+TARTAN: Language Design for the Ironman Requirement: Notes and Examples
+Mary Shaw, Paul Hilfinger, Wm. A. Wulf
+Carnegie-Mellon University technical report CMU-CS-78-132
+
+A History of CLU
+Barbara Liskov
+Massachusetts Institute of Technology, April 1992
+(sorry, but my copy has no publication information)
+
+Eiffel: An introduction
+Bertrand Meyer
+Interactive Software Engineering Inc. report TR-EI-3/GI version 2.1
+
+Early Experience with Mesa
+Charles M. Geschke, James H. Morris Jr., Edwin H Slatterthwaite
+Communications of the ACM, August 1977, volume 20, number 8
+
+The Denotational Semantics of Programming Languages
+R.D. Tennent
+Communications of the ACM, August 1976, volume 19, number 8
+
+Self: The Power of Simplicity
+David Ungar, R. B. Smith
+OOPSLA '87 Conference Proceedings
+SIGPLAN Notices, volume 22, number 12, December 1987
+
+From Modula to Oberon
+N. Wirth
+Tuesday 23 February 1988
+(sorry, but my copy has no publication information)
+
+The Ada Rational
+I suggest this because Ada exposes some language structures as choices
+available to the programmer that other languages implicitly make.
 
 ## Books
 
