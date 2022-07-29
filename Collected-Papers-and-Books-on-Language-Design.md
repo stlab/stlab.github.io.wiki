@@ -6,6 +6,12 @@ Ken Iverson’s _Notation as a Tool of Thought_
 
 John Backus’s _Can Programming Be Liberated From the von Neumann Style?_
 
+Dennis Ritchie’s “The Development of the C Language” (my version attached) ascribes it to BCPL and B compatibility.
+See the end of the section “Origins: the languages” and the first part of the section “Embryonic C”.
+
+https://dl.acm.org/doi/abs/10.1145/155360.155580
+From HOPL-2: https://dl.acm.org/toc/sigplan/1993/28/3
+
 ### Specific Languages
 
 1. Specific languages
